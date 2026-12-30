@@ -1,5 +1,6 @@
 <p align="center">
-<img width="440" alt="472_Sem_Titulo_20261230192435" src="https://github.com/user-attachments/assets/836f309b-0104-4781-928a-b70d0e1ddcba" />
+<img width="700" alt="1187_Sem_Titulo_20261230213224" src="https://github.com/user-attachments/assets/549aacc3-5366-434f-bb76-4b3888578149" />
+
 
 <p align="center">
 arte por mim bleeeh :P
